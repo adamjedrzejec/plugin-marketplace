@@ -1,0 +1,19 @@
+{
+  "name": "dev-flow",
+  "description": "SDLC orchestration framework — planning, coding, testing, and review with specialized agents and skills",
+  "version": "1.0.0",
+  "author": {
+    "name": "Adam Jędrzejec"
+  },
+  "repository": "https://github.com/adamjedrzejec/plugin-marketplace",
+  "license": "MIT",
+  "keywords": ["sdlc", "planning", "testing", "code-review"],
+  "agents": [ 
+    "./agents" 
+  ],
+  "skills": [ 
+    "./skills/documentation-writer",
+    "./skills/naming-checker",
+    "./skills/task-breakdown"
+  ]
+}
